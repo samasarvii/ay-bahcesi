@@ -1,5 +1,7 @@
 # 🌙 Ay Bahçesi
 
+![Ay ışığında laleler, süsenler ve zambakların arasında çiçek sulayan altın bir peri](assets/ay-bahcesi-kapak.webp)
+
 **Elini kaldır, bir çiçek dik. Sulamayı periye bırak.**
 
 Ay Bahçesi, tarayıcıda kendi suluboya bahçeni büyütebildiğin küçük bir deney. Kamera elini takip ediyor. İki parmağını birleştirdiğinde ekranda bir çiçek büyüyor, altın bir peri gelip onu suluyor.
