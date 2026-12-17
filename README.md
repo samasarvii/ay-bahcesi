@@ -1,6 +1,6 @@
 # 🌙 Ay Bahçesi
 
-![Ay ışığında laleler, süsenler ve zambakların arasında çiçek sulayan altın bir peri](assets/ay-bahcesi-kapak.webp)
+![Ay Bahçesi demosu. Çiçekler sırayla büyürken altın periler gelip onları suluyor.](assets/ay-bahcesi-demo.gif)
 
 **Elini kaldır, bir çiçek dik. Sulamayı periye bırak.**
 
